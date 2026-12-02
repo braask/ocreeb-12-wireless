@@ -1,0 +1,6 @@
+if SHIELD_OCREEB12W
+
+config ZMK_KEYBOARD_NAME
+    default "Ocreeb12W"
+
+endif

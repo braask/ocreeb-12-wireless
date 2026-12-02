@@ -1,0 +1,14 @@
+# KiCad
+*-backups/
+*.lck
+fp-info-cache
+*.kicad_prl
+*.bak
+*-bak
+_autosave-*
+\#auto_saved_files#
+
+# OS / junk
+.DS_Store
+._*
+Thumbs.db

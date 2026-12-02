@@ -1,0 +1,1536 @@
+(kicad_sch (version 20231120) (generator "ocreeb_script") (generator_version "9.0")
+  (uuid "0adbeb99-09bb-4034-a42b-dd4a73d48a50")
+  (paper "A3")
+  (title_block (title "Ocreeb-12 Wireless") (rev "0.1") (comment 1 "nice!nano v2 / ZMK"))
+  (lib_symbols
+(symbol "ocreeb:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ocreeb:SW_SPDT"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SW_SPDT_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.651 0.254) (xy 1.651 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 2.54)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 -2.54)
+				(radius 0.4572)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SW_SPDT_1_1"
+			(rectangle
+				(start -3.175 3.81)
+				(end 3.175 -3.81)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 2.54 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -2.54 180)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ocreeb:RotaryEncoder_Switch"
+		(pin_names
+			(offset 0.254)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 0 6.604 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RotaryEncoder_Switch"
+			(at 0 -6.604 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -3.81 4.064 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 6.604 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "rotary switch encoder switch push button"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "RotaryEncoder*Switch*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "RotaryEncoder_Switch_0_1"
+			(rectangle
+				(start -5.08 5.08)
+				(end 5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -3.81 2.54) (xy -3.81 2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 0) (xy -3.81 0) (xy -3.81 -1.016) (xy -3.302 -2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.81 -2.54) (xy -3.81 -2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.318 0) (xy -3.81 0) (xy -3.81 1.016) (xy -3.302 2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -3.81 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 -1.778) (xy -0.635 1.778)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -0.381 0)
+				(radius 1.905)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.381 -1.778) (xy -0.381 1.778)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.381 -2.794)
+				(mid -3.0988 -0.0635)
+				(end -0.381 2.667)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.127 1.778) (xy -0.127 -1.778)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 2.921) (xy -0.508 2.667) (xy 0.127 2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 -3.048) (xy -0.508 -2.794) (xy 0.127 -2.413)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 1.016) (xy 3.81 -1.016)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 0) (xy 3.429 0)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 4.318 1.016)
+				(radius 0.127)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 4.318 -1.016)
+				(radius 0.127)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.54) (xy 4.318 2.54) (xy 4.318 1.016)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -2.54) (xy 4.318 -2.54) (xy 4.318 -1.016)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "RotaryEncoder_Switch_1_1"
+			(pin passive line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "S1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "S1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "S2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "S2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ocreeb:D"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_0_1"
+			(polyline
+				(pts
+					(xy -1.27 1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ocreeb:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "ocreeb:nice_nano" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (property "Reference" "U" (at 0 17.78 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "nice!nano v2" (at 0 -17.78 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:nice_nano_v2" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "https://nicekeyboards.com/docs/nice-nano/pinout-schematic" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "nice!nano v2, nRF52840 Pro Micro-kompatibel" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (symbol "nice_nano_0_1" (rectangle (start -7.62 15.24) (end 7.62 -15.24) (stroke (width 0.254) (type default)) (fill (type background))))
+  (symbol "nice_nano_1_1"
+    (pin passive line (at -10.16 13.97 0) (length 2.54) (name "D1_P0.06" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 13.97 180) (length 2.54) (name "RAW_BAT+" (effects (font (size 1.016 1.016)))) (number "24" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 11.43 0) (length 2.54) (name "D0_P0.08" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 11.43 180) (length 2.54) (name "GND" (effects (font (size 1.016 1.016)))) (number "23" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 8.89 0) (length 2.54) (name "GND" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 8.89 180) (length 2.54) (name "RST" (effects (font (size 1.016 1.016)))) (number "22" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 6.35 0) (length 2.54) (name "GND" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 6.35 180) (length 2.54) (name "VCC_3V3" (effects (font (size 1.016 1.016)))) (number "21" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 3.81 0) (length 2.54) (name "D2_P0.17" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 3.81 180) (length 2.54) (name "D21_P0.31" (effects (font (size 1.016 1.016)))) (number "20" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 1.27 0) (length 2.54) (name "D3_P0.20" (effects (font (size 1.016 1.016)))) (number "6" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 1.27 180) (length 2.54) (name "D20_P0.29" (effects (font (size 1.016 1.016)))) (number "19" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 -1.27 0) (length 2.54) (name "D4_P0.22" (effects (font (size 1.016 1.016)))) (number "7" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 -1.27 180) (length 2.54) (name "D19_P0.02" (effects (font (size 1.016 1.016)))) (number "18" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 -3.81 0) (length 2.54) (name "D5_P0.24" (effects (font (size 1.016 1.016)))) (number "8" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 -3.81 180) (length 2.54) (name "D18_P1.15" (effects (font (size 1.016 1.016)))) (number "17" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 -6.35 0) (length 2.54) (name "D6_P1.00" (effects (font (size 1.016 1.016)))) (number "9" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 -6.35 180) (length 2.54) (name "D15_P1.13" (effects (font (size 1.016 1.016)))) (number "16" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 -8.89 0) (length 2.54) (name "D7_P0.11" (effects (font (size 1.016 1.016)))) (number "10" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 -8.89 180) (length 2.54) (name "D14_P1.11" (effects (font (size 1.016 1.016)))) (number "15" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 -11.43 0) (length 2.54) (name "D8_P1.04" (effects (font (size 1.016 1.016)))) (number "11" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 -11.43 180) (length 2.54) (name "D16_P0.10" (effects (font (size 1.016 1.016)))) (number "14" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at -10.16 -13.97 0) (length 2.54) (name "D9_P1.06" (effects (font (size 1.016 1.016)))) (number "12" (effects (font (size 1.016 1.016)))))
+    (pin passive line (at 10.16 -13.97 180) (length 2.54) (name "D10_P0.09" (effects (font (size 1.016 1.016)))) (number "13" (effects (font (size 1.016 1.016)))))
+  )
+)
+  )
+(symbol (lib_id "ocreeb:SW_Push") (at 101.6 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b65ed5ba-459a-492e-a7f9-8c7a9af07fa4")
+  (property "Reference" "SW1" (at 101.60 45.72 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 101.60 55.88 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 101.6 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 101.6 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 101.6 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 101.6 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "d469d4a3-77ae-4277-ac72-506703c590f1"))
+  (pin "2" (uuid "046f192d-41d5-47e5-af8a-eb32e5febb4e"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW1") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 101.6 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "efe012bd-4f5c-4fba-86bd-a45f0acdcdd6")
+  (property "Reference" "D1" (at 101.60 58.42 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 101.60 68.58 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 101.6 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 101.6 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 101.6 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 101.6 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "116d27e3-a709-4b97-8e5c-f935a2fe4c2c"))
+  (pin "2" (uuid "248f9781-29d9-4809-9ace-b409df764afb"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D1") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 162.56 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9df57e30-39cd-43f5-acdd-5b16a254517d")
+  (property "Reference" "SW2" (at 162.56 45.72 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 162.56 55.88 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 162.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 162.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 162.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 162.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "49299d37-7fa2-4cad-8bbb-76ab65249f9c"))
+  (pin "2" (uuid "3523af27-a34e-46a3-b33b-5da52ca2679b"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW2") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 162.56 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1d210d32-ef93-45e5-8d60-c46671202ac1")
+  (property "Reference" "D2" (at 162.56 58.42 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 162.56 68.58 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 162.56 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 162.56 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 162.56 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 162.56 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "a1b5cb49-a879-414b-a5e9-3969a962e85f"))
+  (pin "2" (uuid "bf0d4d39-0b01-42b4-a2fc-85253961cc8b"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D2") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 223.51999999999998 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0cff59b0-59d0-4f86-bac6-54fc3fdd135a")
+  (property "Reference" "SW3" (at 223.52 45.72 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 223.52 55.88 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 223.51999999999998 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 223.51999999999998 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 223.51999999999998 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 223.51999999999998 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "afaa3110-5b53-4e3a-ac07-80fc3629c2c7"))
+  (pin "2" (uuid "7e793215-bda0-4882-8e0e-9c9621e6cb01"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW3") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 223.51999999999998 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c0e4b093-e0f9-4892-a3b8-8432b4d50306")
+  (property "Reference" "D3" (at 223.52 58.42 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 223.52 68.58 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 223.51999999999998 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 223.51999999999998 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 223.51999999999998 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 223.51999999999998 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "24ad0df3-1b19-4ed0-a859-35590f8027f5"))
+  (pin "2" (uuid "e9986576-5ec8-4a11-9a3c-4d9dbcbeb377"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D3") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 284.48 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "011500a9-7d27-4c04-a74c-8a9bc132458f")
+  (property "Reference" "SW4" (at 284.48 45.72 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 284.48 55.88 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 284.48 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 284.48 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 284.48 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 284.48 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "8faafd6b-4436-401c-a414-16afdbff7d1f"))
+  (pin "2" (uuid "768ccec0-e7d4-4ef5-bef6-de792a40555f"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW4") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 284.48 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d2015ff8-561f-4bc9-885a-07272ad65a1f")
+  (property "Reference" "D4" (at 284.48 58.42 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 284.48 68.58 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 284.48 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 284.48 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 284.48 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 284.48 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "f422239d-a8a2-4a0a-97da-3154ad3af940"))
+  (pin "2" (uuid "093f1bb2-c74e-463c-b2d3-6ebc9a101f46"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D4") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 101.6 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8b57384c-fdc9-4f01-9fbd-5ab85c629409")
+  (property "Reference" "SW5" (at 101.60 81.28 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 101.60 91.44 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 101.6 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 101.6 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 101.6 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 101.6 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "7a57a7de-f788-41c6-8462-5e174baedddc"))
+  (pin "2" (uuid "a52dadc0-430b-43d9-bb3b-19590ba78db5"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW5") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 101.6 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "62e2da42-3675-4bae-a1d1-cb58af06bc20")
+  (property "Reference" "D5" (at 101.60 93.98 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 101.60 104.14 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 101.6 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 101.6 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 101.6 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 101.6 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "4594c809-2546-41ff-8b2d-4910673da63c"))
+  (pin "2" (uuid "13ec3ca2-1b23-4c2c-af83-d6fe9a83c74a"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D5") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 162.56 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ff6ebc43-c0e7-4048-92bc-37b2341d3b91")
+  (property "Reference" "SW6" (at 162.56 81.28 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 162.56 91.44 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 162.56 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 162.56 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 162.56 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 162.56 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "5ee9f9e1-c298-44d0-91a1-4227c5dc4160"))
+  (pin "2" (uuid "2f97da8e-1530-4725-b750-0a6df6d88631"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW6") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 162.56 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "75708245-43e7-44d5-b5e6-6acef225acd6")
+  (property "Reference" "D6" (at 162.56 93.98 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 162.56 104.14 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 162.56 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 162.56 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 162.56 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 162.56 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "86d9d7cc-fea3-45b8-a8f9-9a176c0e5a46"))
+  (pin "2" (uuid "cc026cda-4604-486f-98a5-011aabf99409"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D6") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 223.51999999999998 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "54bc57dd-4043-4c5a-9d26-bbc4bac6ea52")
+  (property "Reference" "SW7" (at 223.52 81.28 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 223.52 91.44 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 223.51999999999998 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 223.51999999999998 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 223.51999999999998 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 223.51999999999998 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "006bc6e4-f0a7-4cbd-acde-df5b44f50e01"))
+  (pin "2" (uuid "b371f38f-17e9-4ba7-b171-9b679b02c045"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW7") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 223.51999999999998 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ad978b73-9534-4b04-a7b8-92ccdb5cfc50")
+  (property "Reference" "D7" (at 223.52 93.98 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 223.52 104.14 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 223.51999999999998 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 223.51999999999998 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 223.51999999999998 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 223.51999999999998 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "7f934306-a3e6-4ad3-8d55-761790705dd5"))
+  (pin "2" (uuid "15bb70bd-c4da-4cef-b648-8dc8547bb4d3"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D7") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 284.48 86.36 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c2dfa01b-c7ac-4541-a630-559fa651650a")
+  (property "Reference" "SW8" (at 284.48 81.28 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 284.48 91.44 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 284.48 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 284.48 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 284.48 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 284.48 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "aeb3cf6c-61c7-4313-952b-e4e32da7b0df"))
+  (pin "2" (uuid "798f2559-745a-4cdb-a6b6-48cbe7bb3068"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW8") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 284.48 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ac1a4f4a-3563-4d63-afa1-8f2d8c1e56eb")
+  (property "Reference" "D8" (at 284.48 93.98 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 284.48 104.14 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 284.48 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 284.48 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 284.48 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 284.48 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "562ad2ca-0374-42e6-bbd3-e555a90d3f87"))
+  (pin "2" (uuid "51a9da3e-890d-4fd8-88dc-db75fc3b55ca"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D8") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 101.6 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "698b92b3-d7ef-424b-907f-6e998b1650d9")
+  (property "Reference" "SW9" (at 101.60 116.84 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 101.60 127.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 101.6 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 101.6 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 101.6 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 101.6 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "81165011-8d68-4fc4-ac06-fd460f321107"))
+  (pin "2" (uuid "2dd26987-e4f6-451b-aeaf-4bc50bbbc452"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW9") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 101.6 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e8fb7e74-b347-42d5-872f-11d9f0cf071b")
+  (property "Reference" "D9" (at 101.60 129.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 101.60 139.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 101.6 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 101.6 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 101.6 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 101.6 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "28a87f66-996e-44ee-a9d2-666ccb655538"))
+  (pin "2" (uuid "e893eee3-cc72-4860-acf1-178e564ceefa"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D9") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 162.56 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3d62c479-1e09-4ebc-a83a-b7df0d98acec")
+  (property "Reference" "SW10" (at 162.56 116.84 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 162.56 127.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 162.56 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 162.56 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 162.56 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 162.56 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "98ad572f-4021-4457-8f83-f412477f544a"))
+  (pin "2" (uuid "0debc256-fd74-42a8-b781-7732e5676d16"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW10") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 162.56 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "553f9896-2e70-499a-872c-66ec7ccaec6d")
+  (property "Reference" "D10" (at 162.56 129.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 162.56 139.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 162.56 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 162.56 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 162.56 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 162.56 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "7d9488a4-3ccc-4f9b-8469-ccd3d81f64fa"))
+  (pin "2" (uuid "c6a519c8-3a3e-4710-94ec-6439876c4cd3"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D10") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 223.51999999999998 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a53d02e1-9e95-48f5-912b-3e02d3b45671")
+  (property "Reference" "SW11" (at 223.52 116.84 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 223.52 127.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 223.51999999999998 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 223.51999999999998 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 223.51999999999998 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 223.51999999999998 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "0ead2eeb-be65-4e08-935f-377c392ce269"))
+  (pin "2" (uuid "30c233d0-1996-42dc-8b19-d13c985f7ef6"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW11") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 223.51999999999998 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "517f43d5-8b93-473e-8b90-f1dea2718d00")
+  (property "Reference" "D11" (at 223.52 129.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 223.52 139.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 223.51999999999998 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 223.51999999999998 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 223.51999999999998 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 223.51999999999998 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "90c3aa53-2aa6-4fd5-97e8-d6f30dd1e18c"))
+  (pin "2" (uuid "0523a662-f948-490d-ade5-2ac81a094ac7"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D11") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_Push") (at 284.48 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ac75a088-644c-4f68-8519-2cc561c1561c")
+  (property "Reference" "SW12" (at 284.48 116.84 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MX_Hotswap" (at 284.48 127.00 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:Hotswap_MX_CPG151101S11" (at 284.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 284.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 284.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C41430893" (at 284.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "4ff56eb3-a498-4c02-a3c8-a97a8a48459c"))
+  (pin "2" (uuid "8d457f22-9c6a-4fcf-9473-15477f1e5d0c"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW12") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 284.48 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "16f95c68-990e-4948-b9e9-9d5c7d834f05")
+  (property "Reference" "D12" (at 284.48 129.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 284.48 139.70 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 284.48 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 284.48 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 284.48 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 284.48 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "448e0598-1b40-4225-a046-aaedeb70cbf4"))
+  (pin "2" (uuid "2591567b-8268-436b-97eb-a1928509e276"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D12") (unit 1))))
+)
+(symbol (lib_id "ocreeb:RotaryEncoder_Switch") (at 101.6 177.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "82a2853d-ef46-4c7d-8543-ad147a8b4e67")
+  (property "Reference" "ENC1" (at 101.60 172.72 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "EC11/PEC11R" (at 101.60 182.88 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:RotaryEncoder_EC11_PEC11R_Universal" (at 101.6 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 101.6 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 101.6 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "A" (uuid "8c48a2ae-e903-45b5-8f21-190bc93acc7c"))
+  (pin "C" (uuid "36d4411a-8001-4d48-ba32-377fe9ee1b57"))
+  (pin "B" (uuid "57ecd9fd-b5bb-44be-a032-7deb3374464f"))
+  (pin "S1" (uuid "9215d50f-8709-4fe4-bd8f-ee07cb4f3902"))
+  (pin "S2" (uuid "253667ab-1142-4ad3-ac38-cae29ca494d5"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "ENC1") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 132.07999999999998 193.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "032500d9-6faf-4426-81ea-d29ce403ef09")
+  (property "Reference" "D13" (at 132.08 187.96 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 132.08 198.12 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 132.07999999999998 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 132.07999999999998 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 132.07999999999998 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 132.07999999999998 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "f894ff27-0f76-48d7-b03b-8b7da42347ab"))
+  (pin "2" (uuid "96eb1e80-3edb-4ae3-9ec0-7f6cdae31990"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D13") (unit 1))))
+)
+(symbol (lib_id "ocreeb:RotaryEncoder_Switch") (at 223.51999999999998 177.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d49016a6-bfc6-4194-895b-35a1b204272c")
+  (property "Reference" "ENC2" (at 223.52 172.72 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "EC11/PEC11R" (at 223.52 182.88 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:RotaryEncoder_EC11_PEC11R_Universal" (at 223.51999999999998 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 223.51999999999998 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 223.51999999999998 177.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "A" (uuid "8e727af0-f537-40b7-a717-c9adc3a52cbf"))
+  (pin "C" (uuid "570b5a44-5474-40fc-91d7-356874e09ae9"))
+  (pin "B" (uuid "eefb3847-5da6-45b1-b809-44536952de9c"))
+  (pin "S1" (uuid "82007dce-cc98-4187-9e80-dcc05c04b325"))
+  (pin "S2" (uuid "c81be82c-d574-4e7a-b9d5-4ed0a34254f5"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "ENC2") (unit 1))))
+)
+(symbol (lib_id "ocreeb:D") (at 253.99999999999997 193.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6fae6538-5a58-4ac6-922c-59f81490751b")
+  (property "Reference" "D14" (at 254.00 187.96 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "1N4148W" (at 254.00 198.12 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:D_SOD-123" (at 253.99999999999997 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 253.99999999999997 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 253.99999999999997 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C81598" (at 253.99999999999997 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "4600ce2a-787a-4a8c-92fc-ee69fc1a73d3"))
+  (pin "2" (uuid "a832d0fa-d33c-489f-a4ab-7dc8347086c6"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "D14") (unit 1))))
+)
+(symbol (lib_id "ocreeb:nice_nano") (at 38.1 101.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "21562fa5-ed65-4282-8573-8fdb52e92841")
+  (property "Reference" "U1" (at 38.10 81.28 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "nice!nano v2" (at 38.10 121.92 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:nice_nano_v2" (at 38.1 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 38.1 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 38.1 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "10b73255-ade9-4650-8019-e69f843f0cf6"))
+  (pin "24" (uuid "3791047d-7ecb-4063-ba00-617271423b27"))
+  (pin "2" (uuid "f824b618-9099-49f5-9289-8e72e1a25589"))
+  (pin "23" (uuid "9ea9cd12-8b52-43e0-9d39-ed247fc8c03d"))
+  (pin "3" (uuid "c60bcbf4-f686-402e-b182-ce4a40c6eab3"))
+  (pin "22" (uuid "d0976f74-026c-47e9-ad70-2fcb1d0d1b95"))
+  (pin "4" (uuid "b4e35b75-ee13-46d0-bd9a-1366dfcffc45"))
+  (pin "21" (uuid "e6335a02-0d5e-4371-a463-6cb6dd32a320"))
+  (pin "5" (uuid "6f642b67-1f0e-46bd-b747-72c36ec69f0c"))
+  (pin "20" (uuid "55742e92-0bc7-4767-990d-a4dcb2b8d6e8"))
+  (pin "6" (uuid "2d48cf0b-66e4-451c-9570-c897ea9104b8"))
+  (pin "19" (uuid "166d8ed9-8894-4192-917b-11a95a388608"))
+  (pin "7" (uuid "4bf8f02a-a71b-42c7-a5d3-5977c4df58e9"))
+  (pin "18" (uuid "3834f9af-ffef-4779-910f-d7e8a4404c9c"))
+  (pin "8" (uuid "5771c260-d04c-4731-8bc0-c375c028dd28"))
+  (pin "17" (uuid "74376350-4d58-4667-9128-740b69ac5c0e"))
+  (pin "9" (uuid "4e2352d8-4ad2-4ce1-9eeb-edf890933f89"))
+  (pin "16" (uuid "03b46ee6-ce24-4f11-aaf9-6de7940199da"))
+  (pin "10" (uuid "72d68c90-7921-464b-b214-cac216bf1051"))
+  (pin "15" (uuid "b3c901cc-af5c-4def-a62d-1f2284c4d7a7"))
+  (pin "11" (uuid "4b40eee8-3f54-4914-b2c7-d12de1708484"))
+  (pin "14" (uuid "284dc056-66ff-4dbd-b626-30e9a13e6df9"))
+  (pin "12" (uuid "631c000f-9514-4a08-8ffa-bfc4719c6814"))
+  (pin "13" (uuid "ca332fd2-c70a-4ea0-a5a1-6ecc8cc7f3b2"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "U1") (unit 1))))
+)
+(symbol (lib_id "ocreeb:SW_SPDT") (at 38.1 182.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cd697338-77ac-4db9-b513-3c8201d43107")
+  (property "Reference" "SW13" (at 38.10 177.80 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "MSK12C02" (at 38.10 187.96 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:SW_SPDT_MSK12C02" (at 38.1 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 38.1 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 38.1 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "LCSC" "C431540" (at 38.1 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "2" (uuid "2f4b4231-e47e-4524-b9da-5f429cfc471d"))
+  (pin "1" (uuid "7d139378-d30b-43b6-81a5-3f5b166cfac6"))
+  (pin "3" (uuid "d19c2cb5-2927-431b-967f-bbb798ecd738"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "SW13") (unit 1))))
+)
+(symbol (lib_id "ocreeb:Conn_01x02") (at 38.1 208.28 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "435f9472-db92-4390-86bf-0e6f29b9260e")
+  (property "Reference" "J1" (at 38.10 203.20 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "JST-PH 2p BAT" (at 38.10 213.36 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal" (at 38.1 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 38.1 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 38.1 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "12ae813f-7cb0-4eee-8079-3997a175260f"))
+  (pin "2" (uuid "aa16865a-3c77-4b89-a5a8-b9ca7ff0e5e1"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "J1") (unit 1))))
+)
+(symbol (lib_id "ocreeb:Conn_01x02") (at 38.1 233.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9fc01836-2617-463a-a4b0-b1a795b5c087")
+  (property "Reference" "J2" (at 38.10 228.60 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "RESET" (at 38.10 238.76 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "ocreeb:PinHeader_1x02_P2.54mm_Vertical" (at 38.1 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 38.1 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 38.1 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (pin "1" (uuid "d51c9994-3f20-4757-a026-71eee83ed92b"))
+  (pin "2" (uuid "a83866d9-3a54-40aa-90f3-6d8bfe89f99a"))
+  (instances (project "ocreeb12w" (path "/0adbeb99-09bb-4034-a42b-dd4a73d48a50" (reference "J2") (unit 1))))
+)
+(global_label "COL0" (shape passive) (at 96.52 50.80 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "67b146ad-15a3-49fb-bbed-8dd88d8107a3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 96.52 50.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K00" (shape passive) (at 106.68 50.80 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "33339c62-216b-45c9-a4a0-fa9790f15485") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 106.68 50.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW0" (shape passive) (at 97.79 63.50 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f5e5f6ac-e694-4b61-9ebc-73aa516e860e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 97.79 63.50 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K00" (shape passive) (at 105.41 63.50 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5ae031f4-ccbb-4dcc-b2be-e0876ffffa3a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 105.41 63.50 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL1" (shape passive) (at 157.48 50.80 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d9ffbf04-fc94-48df-8ed8-95bf5fe9eec1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 157.48 50.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K01" (shape passive) (at 167.64 50.80 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0b3c74ed-3e36-498b-acd7-329617a507d8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 167.64 50.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW0" (shape passive) (at 158.75 63.50 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e9ee7d0e-d57a-4738-8f3f-d3e045d1b8ca") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 158.75 63.50 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K01" (shape passive) (at 166.37 63.50 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7774e723-3572-4c8c-adb6-1a5e5912286c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 166.37 63.50 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL2" (shape passive) (at 218.44 50.80 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7a06a1fc-501f-4103-b40e-d2674eb9e447") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 218.44 50.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K02" (shape passive) (at 228.60 50.80 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3c20cf13-6794-49fb-a537-60a9ad39fe87") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 228.60 50.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW0" (shape passive) (at 219.71 63.50 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "87e24dd0-7dd1-44e2-a584-f7a36100359a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 219.71 63.50 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K02" (shape passive) (at 227.33 63.50 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9c76f7fe-dd59-4fec-8b81-5c01aa251217") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 227.33 63.50 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL3" (shape passive) (at 279.40 50.80 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dd85bf07-eda2-4c5a-b57f-38c9fcc70ff4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 279.40 50.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K03" (shape passive) (at 289.56 50.80 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "86bedefc-0fb1-49f4-b3e9-c11d62bb4eee") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 289.56 50.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW0" (shape passive) (at 280.67 63.50 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fbf2ec11-cbfc-4a82-a119-943db2e981a3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 280.67 63.50 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K03" (shape passive) (at 288.29 63.50 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ec54faf8-6c64-4b4b-b151-a14f06690400") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 288.29 63.50 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL0" (shape passive) (at 96.52 86.36 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "73c85d30-c730-4ff5-9db4-e5fc97a565cf") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 96.52 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K10" (shape passive) (at 106.68 86.36 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "04784775-f422-4dcf-aeb0-ec46a1beadff") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 106.68 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW1" (shape passive) (at 97.79 99.06 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a57e3652-6551-45d0-bc07-78419a98c186") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 97.79 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K10" (shape passive) (at 105.41 99.06 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "84cb7907-36d2-4e54-9cf0-4f13ed376e08") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 105.41 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL1" (shape passive) (at 157.48 86.36 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "39a4614a-73bd-49be-92be-3ad2cd5a574a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 157.48 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K11" (shape passive) (at 167.64 86.36 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fe0b8446-9702-4466-8048-f6efffdfb438") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 167.64 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW1" (shape passive) (at 158.75 99.06 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "79cf9ac9-de10-4c51-8da2-3bc6401640be") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 158.75 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K11" (shape passive) (at 166.37 99.06 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "041c5985-a704-4b1f-94a4-8e464dc9090d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 166.37 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL2" (shape passive) (at 218.44 86.36 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "12dd2833-dbf3-48c6-8f7b-55fa0db7f009") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 218.44 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K12" (shape passive) (at 228.60 86.36 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7e659e38-0355-4810-89ba-62ebd49d576d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 228.60 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW1" (shape passive) (at 219.71 99.06 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fba15ce5-1293-4284-a301-6d048572e086") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 219.71 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K12" (shape passive) (at 227.33 99.06 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d7b0f4cc-bd73-418c-bbdf-9f90d5f60ca9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 227.33 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL3" (shape passive) (at 279.40 86.36 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f1ff42d5-b8b3-459a-8a83-3e233bb12140") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 279.40 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K13" (shape passive) (at 289.56 86.36 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b66ebc76-0245-42b8-95ab-824cb98938d5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 289.56 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW1" (shape passive) (at 280.67 99.06 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9b6005c1-2342-41cc-84ce-a35345d85074") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 280.67 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K13" (shape passive) (at 288.29 99.06 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "622ea5df-4d8b-4564-8258-8cfe5997a9c8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 288.29 99.06 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL0" (shape passive) (at 96.52 121.92 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5164bc21-ab68-47f3-8cef-38406ed32d48") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 96.52 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K20" (shape passive) (at 106.68 121.92 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0fee2e4b-9371-4c37-b483-fb3e587c5fd7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 106.68 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW2" (shape passive) (at 97.79 134.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92a3477b-af37-458b-a1c1-8e6a74fff66d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 97.79 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K20" (shape passive) (at 105.41 134.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "719e020b-90f1-45d1-b7b1-f53d4744e9e9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 105.41 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL1" (shape passive) (at 157.48 121.92 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d9f4df96-ebe4-4cb2-a851-4282852a34ba") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 157.48 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K21" (shape passive) (at 167.64 121.92 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0b6cbf25-6e18-47d5-959a-69aee81f2215") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 167.64 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW2" (shape passive) (at 158.75 134.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d364909f-d236-4889-bfef-584f93587471") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 158.75 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K21" (shape passive) (at 166.37 134.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e97cac9a-c806-445b-ae8d-b0279146d377") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 166.37 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL2" (shape passive) (at 218.44 121.92 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "eb83b2ac-fdd4-45ab-8506-7b04a3b2a8ef") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 218.44 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K22" (shape passive) (at 228.60 121.92 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5b8c9447-26d9-4611-ab50-d9891c2da5f6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 228.60 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW2" (shape passive) (at 219.71 134.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9be78762-463c-4a2e-b779-d84bf7210ca3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 219.71 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K22" (shape passive) (at 227.33 134.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "76bc1934-5aa1-4a22-ac7a-ab1f05480ce6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 227.33 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL3" (shape passive) (at 279.40 121.92 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8e14b348-189a-4096-b8db-ce55d95ba760") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 279.40 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K23" (shape passive) (at 289.56 121.92 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ceb68239-0864-4309-88a4-4d913e1b61b3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 289.56 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW2" (shape passive) (at 280.67 134.62 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0ef294b3-0d56-47c4-afc8-0849c3df18f5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 280.67 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K23" (shape passive) (at 288.29 134.62 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "80de1c23-0131-431d-b528-985ba15e57ce") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 288.29 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ENC1_A" (shape passive) (at 93.98 175.26 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "448682d0-8fa2-4e5b-930f-e2366f841fe5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 175.26 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "GND" (shape passive) (at 93.98 177.80 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9180270c-de4e-4b0d-b9c4-6c3cc4d6498d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 177.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ENC1_B" (shape passive) (at 93.98 180.34 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4f8c9e27-e7a6-4b4b-9e00-6614eaf7ed4e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL0" (shape passive) (at 109.22 175.26 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3848810d-7c8f-444e-bbe3-8c2642bc6803") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 109.22 175.26 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K30" (shape passive) (at 109.22 180.34 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2b2d0b81-073c-479a-9b8d-11c854cf9ed4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 109.22 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW3" (shape passive) (at 128.27 193.04 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e7fcb6af-d7b9-4461-9842-df903a5839e7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 128.27 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K30" (shape passive) (at 135.89 193.04 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4ac9f4ca-050c-45a5-8ec5-1541fca01d32") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 135.89 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ENC2_A" (shape passive) (at 215.90 175.26 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "271a1b25-043a-44c3-9107-b40151728669") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 215.90 175.26 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "GND" (shape passive) (at 215.90 177.80 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "60d075b2-5fd5-4967-a077-fd6165909025") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 215.90 177.80 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ENC2_B" (shape passive) (at 215.90 180.34 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "82545b0a-fc8e-4705-899f-beabe79b8e6a") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 215.90 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL3" (shape passive) (at 231.14 175.26 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0a402ff2-45bf-45cc-9ed5-3b46e0c771f7") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 231.14 175.26 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K33" (shape passive) (at 231.14 180.34 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bff0d152-3618-4859-ac73-2c11888ab18d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 231.14 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW3" (shape passive) (at 250.19 193.04 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dfa07c4a-b5da-44bd-b5c6-878d02c5dfb9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 250.19 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "K33" (shape passive) (at 257.81 193.04 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1b6370d6-04ed-40c7-bab4-96ad3d027ba2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 257.81 193.04 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "RAW" (shape passive) (at 48.26 87.63 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8abf23fc-8a93-4d62-9db4-a7a8d62a6645") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 87.63 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "GND" (shape passive) (at 48.26 90.17 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5ae727e1-9daa-4d4a-a88c-74e4f263a42e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 90.17 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "GND" (shape passive) (at 27.94 92.71 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e7318489-722a-47ea-ad4d-d5917e94c8b2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "RST" (shape passive) (at 48.26 92.71 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3d77d322-62cb-4f05-b9b9-cb5581e701a2") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "GND" (shape passive) (at 27.94 95.25 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "172aaa4b-7def-4e8a-bdb2-58c01b81a11b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 95.25 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ENC2_A" (shape passive) (at 27.94 97.79 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1736861f-6e5c-48cd-9ea1-cc2237251b93") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ENC1_A" (shape passive) (at 48.26 97.79 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0c442825-653d-4b72-9f58-d38fc3beae22") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 97.79 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ENC2_B" (shape passive) (at 27.94 100.33 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a187e1f6-20ff-4162-9623-01cd3c2cb8b6") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 100.33 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ENC1_B" (shape passive) (at 48.26 100.33 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1f0c8d24-d185-4f24-97c1-5956cd1478e8") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 100.33 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL2" (shape passive) (at 27.94 102.87 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f797ee25-d872-4a47-9a42-397743312357") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 102.87 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL0" (shape passive) (at 48.26 102.87 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c04d39cf-531a-4037-8050-cc9e6ab130c9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 102.87 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL3" (shape passive) (at 27.94 105.41 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "026944ac-5b0b-4f7e-9f80-62e58796a5a1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "COL1" (shape passive) (at 48.26 105.41 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f500f99b-4dd0-45d2-9a2f-9d464a019772") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 105.41 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW0" (shape passive) (at 27.94 107.95 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2f75a846-139b-4bc8-9edc-3d673aa9ecaf") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 107.95 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW1" (shape passive) (at 27.94 110.49 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "379b8a39-fac2-4c6c-b175-a4924d8a2513") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 110.49 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW2" (shape passive) (at 27.94 113.03 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a21a93c5-4d95-449f-bf5c-809b7c9ecebb") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "ROW3" (shape passive) (at 27.94 115.57 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "cfe74049-f7af-442b-aaf1-7b1a742694f4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 27.94 115.57 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "BAT+" (shape passive) (at 33.02 182.88 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "26734a41-6a4b-4a46-be38-50aee3129fc3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 182.88 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "RAW" (shape passive) (at 43.18 180.34 0) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0058cfaf-884f-4ddb-87ca-a40d62f457f4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 43.18 180.34 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "BAT+" (shape passive) (at 33.02 208.28 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b607b042-a1cc-4f07-920c-de5887b545e0") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 208.28 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "GND" (shape passive) (at 33.02 210.82 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "acb7b993-e58a-4584-9bfe-64ff1ed7a471") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 210.82 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "RST" (shape passive) (at 33.02 233.68 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "22976093-9227-4701-bd4e-5cc657cd2115") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 233.68 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(global_label "GND" (shape passive) (at 33.02 236.22 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0fc64398-cd07-471a-bcd3-8a7eb604e909") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 33.02 236.22 0) (effects (font (size 1.27 1.27)) (hide yes))))
+(no_connect (at 27.94 87.63) (uuid "a67bc2fa-2632-4f64-8300-9ef51dcfd522"))
+(no_connect (at 27.94 90.17) (uuid "02a86339-1d9e-4950-a929-6af4114add35"))
+(no_connect (at 48.26 95.25) (uuid "9c598fa9-f2bd-4752-878d-05c9ae0281c2"))
+(no_connect (at 48.26 107.95) (uuid "2bd19569-305f-4cd3-a13b-b1ecf97ef342"))
+(no_connect (at 48.26 110.49) (uuid "d783f89e-99b5-4437-989b-9cb455d6eb5c"))
+(no_connect (at 48.26 113.03) (uuid "3af37080-8c33-4712-9059-b72a09382f57"))
+(no_connect (at 48.26 115.57) (uuid "9a84ce57-280e-4d58-8460-57af0e30994d"))
+(no_connect (at 43.18 185.42) (uuid "418086ee-58d6-4c30-b9f0-821712ae0f41"))
+(text "Ocreeb-12 Wireless v0.2 - nice!nano v2, 3x4 MX hotswap + 2 EC11, LiPo via JST-PH + MSK12C02.\nMatris col2row: COL -> brytare -> diod (A) -> (K) ROW. Rattarnas tryck = ROW3 (K30, K33).\nOBS: strömbrytaren bryter BAT+ -> RAW, batteriet laddas bara när brytaren är PÅ." (exclude_from_sim no) (at 12.7 254.0 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d1ce50c0-c498-448d-adef-f3fb4d4e49f0"))
+  (sheet_instances (path "/" (page "1")))
+)

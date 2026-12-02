@@ -1,0 +1,9 @@
+file_format: "1"
+id: ocreeb12w
+name: Ocreeb-12 Wireless
+type: shield
+url: https://github.com/Ocreeb/Ocreeb-12
+requires: [pro_micro]
+features:
+  - keys
+  - encoder

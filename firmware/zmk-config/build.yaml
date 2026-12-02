@@ -1,0 +1,7 @@
+# Byggmatris för GitHub Actions (zmkfirmware/zmk build-user-config, v0.3)
+---
+include:
+  - board: nice_nano_v2
+    shield: ocreeb12w
+  - board: nice_nano_v2
+    shield: settings_reset

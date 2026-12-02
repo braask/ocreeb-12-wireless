@@ -1,0 +1,75 @@
+/*
+ * Ocreeb-12 Wireless – nice!nano v2, 3x4 MX + 2 rattar med tryck.
+ *
+ * Matris col2row: COL (utgång) -> brytare -> diod A->K -> ROW (ingång, pull-down)
+ *   COL0 = D19 (P0.02)   COL1 = D18 (P1.15)   COL2 = D4 (P0.22)   COL3 = D5 (P0.24)
+ *   ROW0 = D6  (P1.00)   ROW1 = D7  (P0.11)   ROW2 = D8 (P1.04)   ROW3 = D9 (P1.06)
+ *   ROW3 används bara av rattarnas tryck: ENC1 = RC(3,0), ENC2 = RC(3,3)
+ * Rattar (C -> GND):
+ *   ENC1 (vänster): A = D21 (P0.31), B = D20 (P0.29)
+ *   ENC2 (höger):   A = D2  (P0.17), B = D3  (P0.20)
+ */
+#include <dt-bindings/zmk/matrix_transform.h>
+
+/ {
+    chosen {
+        zmk,kscan = &kscan0;
+        zmk,matrix-transform = &default_transform;
+    };
+
+    kscan0: kscan {
+        compatible = "zmk,kscan-gpio-matrix";
+        diode-direction = "col2row";
+        wakeup-source;
+
+        col-gpios
+            = <&pro_micro 19 GPIO_ACTIVE_HIGH>
+            , <&pro_micro 18 GPIO_ACTIVE_HIGH>
+            , <&pro_micro 4  GPIO_ACTIVE_HIGH>
+            , <&pro_micro 5  GPIO_ACTIVE_HIGH>
+            ;
+
+        row-gpios
+            = <&pro_micro 6 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 7 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 8 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            , <&pro_micro 9 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
+            ;
+    };
+
+    /* Ordning i keymap: ratt-tryck (vänster, höger), sedan rad 0..2 vänster->höger */
+    default_transform: keymap_transform_0 {
+        compatible = "zmk,matrix-transform";
+        columns = <4>;
+        rows = <4>;
+        map = <
+            RC(3,0)                 RC(3,3)
+            RC(0,0) RC(0,1) RC(0,2) RC(0,3)
+            RC(1,0) RC(1,1) RC(1,2) RC(1,3)
+            RC(2,0) RC(2,1) RC(2,2) RC(2,3)
+        >;
+    };
+
+    /* PEC11R-4215F-S0024: 24 pulser/varv, 24 lägen. För Alps EC11 med 20 lägen: steps = <80> */
+    left_encoder: encoder_left {
+        compatible = "alps,ec11";
+        a-gpios = <&pro_micro 21 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        b-gpios = <&pro_micro 20 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        steps = <96>;
+        status = "okay";
+    };
+
+    right_encoder: encoder_right {
+        compatible = "alps,ec11";
+        a-gpios = <&pro_micro 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        b-gpios = <&pro_micro 3 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        steps = <96>;
+        status = "okay";
+    };
+
+    sensors: sensors {
+        compatible = "zmk,keymap-sensors";
+        sensors = <&left_encoder &right_encoder>;
+        triggers-per-rotation = <24>;
+    };
+};
